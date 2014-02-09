@@ -1,1 +1,1 @@
-Welcome to the rpi-wayfinding wiki!
+[Google Calendar how-to](https://github.com/andrewwippler/rpi-wayfinding/wiki/Getting-the-google-calendar-URL)
