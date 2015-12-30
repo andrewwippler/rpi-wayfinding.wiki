@@ -2,13 +2,13 @@
 #### Webserver
 
 ```
-sudo apt-get install apache2-bin php5-mysql php5-gd php5-curl php5-json
+sudo apt-get install apache2-bin php5-mysql php5-gd php5-curl php5-json php5 libapache2-mod-php5
 ```
 
 ```
 # cd /var/
 # git clone https://github.com/andrewwippler/rpi-wayfinding.git www
-``` 
+```
 
 ##### Crontab:
 
